@@ -19,8 +19,12 @@ First request completed 19:36:28 UTC; other two immediately followed at 3+ secon
 
 ## Separate public functional checks
 
-All three home routes showed EF 45.8%, simulated pressures 88 and 132 mmHg. Resident context test: event `2397ac8cceef4248891319e7cfa8b035` explicitly resolved A/88 mmHg; event `f89322c2ff2740e2b4dc759877fbae25` resolved B/132 mmHg using the previous event; both explicitly simulated. After reset event `bba425f1c718437992b1f6d115a330ec` asked which case was meant. No literature call on the pressure turns. No carryover. Three home requests took 0.451, 1.194 and 0.352 s. Physical iPhone validation, evaluator-access approval and final demo/submission remain distinct gates.
+All three home routes showed EF 45.8%, simulated pressures 88 and 132 mmHg. Resident context test: event `2397ac8cceef4248891319e7cfa8b035` explicitly resolved A/88 mmHg; event `f89322c2ff2740e2b4dc759877fbae25` resolved B/132 mmHg using the previous event; both explicitly simulated. After reset event `bba425f1c718437992b1f6d115a330ec` asked which case was meant. No literature call on the pressure turns. No carryover. Three home requests took 0.451, 1.194 and 0.352 s. Physical iPhone and evaluator access were subsequently confirmed; see the access addendum below. Video and formal submission remain distinct gates.
 
 ## Offline regression checkpoint
 
 43/43 unit tests, 3/3 route smoke and 30/30 frozen development scenarios (35 routed requests, 9/9 intended declines, no unexpected declines). Fixture-driven replay does not exercise actual NVIDIA inference. Do not equate it with the three live tests, a holdout benchmark, clinical accuracy, or user time savings.
+
+## Access addendum (December 22, 2026)
+
+At 14:49 Bogotá the owner reported a successful physical iPhone Safari check following the mobile walkthrough request. This is owner-reported usability confirmation, not an independently recorded device test or a new inference benchmark. At approximately 14:58 Bogotá the standalone GitHub repository was verified public via an unauthenticated API request (HTTP 200, private=false). The branch `hosted-review` and its README returned HTTP 200 anonymously, pointed to the verified NVIDIA runtime and receipt, and contained no tags or releases. Use the [branch-qualified reviewer link](https://github.com/cajirdon/Sap-Cardiac-Dynamics-Week5/tree/hosted-review), not the earlier `main` README. The running code remains pinned to the revision above; this is a documentation-only access update. Demo and formal submission are still pending.

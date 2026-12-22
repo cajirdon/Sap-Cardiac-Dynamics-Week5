@@ -32,4 +32,4 @@ December 21 local HTTP smoke: the resident view label, the two simulated pressur
 
 ## December 22 hosted verification update
 
-The NVIDIA free endpoint passed three public role checks with exact evidence, same simulated values, correct two-turn context and reset; total reported provider cost $0.00. See [the dated receipt](nvidia-live-receipt.md). The current regression suite passed 43/43, and the frozen bank 30/30; these are distinct from the small live sample. Physical iPhone, evaluator access and final demo/submission remain separate gates. Prior local results above are historical, not overwritten.
+The NVIDIA free endpoint passed three public role checks with exact evidence, same simulated values, correct two-turn context and reset; total reported provider cost $0.00. See [the dated receipt](nvidia-live-receipt.md). The current regression suite passed 43/43, and the frozen bank 30/30; these are distinct from the small live sample. The owner reported successful iPhone Safari access and anonymous evaluator repository access was verified. The recorded demo and formal submission remain separate gates. Prior local results above are historical, not overwritten.

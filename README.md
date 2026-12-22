@@ -1,6 +1,6 @@
 # Sap | Cardiac Dynamics
 
-An English-language, fictional-case educational prototype for the AIE11 Certification Challenge. **[Public educational demo](https://sap-cardiac-dynamics-week5.onrender.com/) is live; see the [public verification receipt](docs/nvidia-live-receipt.md). Final submission, evaluator access and physical phone test are separate gates.** The application does not diagnose, prescribe, predict individual function, or connect to patient records.
+An English-language, fictional-case educational prototype for the AIE11 Certification Challenge. **[Public educational demo](https://sap-cardiac-dynamics-week5.onrender.com/) is live; see the [public verification receipt](docs/nvidia-live-receipt.md). Anonymous repository access and user-reported iPhone Safari access are confirmed; recorded demo and formal submission remain separate gates.** The application does not diagnose, prescribe, predict individual function, or connect to patient records.
 
 ## Run locally
 
@@ -71,7 +71,7 @@ No embeddings or vector database are used: a five-card lexical index makes the s
 
 ## Task 4 · End-to-end prototype
 
-The workflow combines versioned retrieval, a real scientific lookup, bounded model selection/abstention, a separate fictional report, and two-turn memory. See the [representative two-turn HTTP trace](docs/combined-flow-smoke.json) for retrieval/tool events and the previous-event link, and the [literature-only trace](docs/live-smoke-trace.json) for the exact verified passage. [AGENTS.md](AGENTS.md) explains the module boundaries. The public endpoint and anonymous HTTP tests passed in all three views. The [live hosted trace receipt](docs/nvidia-live-receipt.md) records separate actual inference and conversation checks. Physical phone and demo remain release gates.
+The workflow combines versioned retrieval, a real scientific lookup, bounded model selection/abstention, a separate fictional report, and two-turn memory. See the [representative two-turn HTTP trace](docs/combined-flow-smoke.json) for retrieval/tool events and the previous-event link, and the [literature-only trace](docs/live-smoke-trace.json) for the exact verified passage. [AGENTS.md](AGENTS.md) explains the module boundaries. The public endpoint and anonymous HTTP tests passed in all three views. The [live hosted trace receipt](docs/nvidia-live-receipt.md) records separate actual inference and conversation checks. The owner reported a successful physical iPhone Safari check; anonymous GitHub access was verified. The recorded demo remains a release gate.
 
 ## Task 5 · Error analysis and evaluation
 
