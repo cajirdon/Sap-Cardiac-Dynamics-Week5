@@ -1,0 +1,7 @@
+# Hosted contingency trial — 22 December 2026
+
+Owner authorized the no-cost 31B trial at 14:23 Bogotá. The remote commit `640fe9dbffb1361fbb265bf92193b6a34f59e3dc` has the same tree as the locally validated candidate (`7259a7ce12ef1c3f42c2212669dd7b258be70815`), parent `8315f119f65aad5de74b25946d06323ed384644e`. Render deployed the candidate at 14:25:45, succeeded at 14:26:24 Bogotá (39.8s), service Live; free instance idle warning applies separately. No changes to simulation or source verification.
+
+Public endpoint test: 19:27:28 UTC, Primary Care / HF-EF-A, HTTP 200, 3.395 seconds end-to-end, run `c9afa6b522d040cebf582669f6c6a2d7`. Local retrieval CTI-FDA-K252736 (0ms); live lookup PMC6713915 verified passage (1566ms); model evidence selection unavailable/invalid (463ms), `google/gemma-4-31b-it:free`. Final abstention: no model-backed literature answer verified; mechanical timing not measured. No unsupported citation rendered.
+
+OpenRouter Upstream Requests: Dec 22 14:27 Bogotá, Gemma 4 31B, Google AI Studio, generation `gen-1797967647-MO86ZZMH89GY0Kbx8hMf`, **429**, one attempt, upstream latency 34ms. No completed generation; free variant. Availability failure, not evidence of the model's reasoning quality. 31B not accepted as a successful live inference checkpoint. Original deployed revision retained for rollback. Do not claim clinical validation or live model success from offline replay.

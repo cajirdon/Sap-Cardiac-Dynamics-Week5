@@ -20,10 +20,15 @@ class HostedModelTests(unittest.TestCase):
             self.assertEqual(f.HOSTED_MODEL, payload["model"])
             self.assertEqual({"prompt":0,"completion":0,"request":0}, payload["provider"]["max_price"])
             self.assertFalse(payload["provider"]["allow_fallbacks"])
-            self.assertEqual(["google-ai-studio"], payload["provider"]["only"])
+            self.assertEqual(["nvidia"], payload["provider"]["only"])
+            self.assertEqual({"enabled": False}, payload["reasoning"])
+            self.assertTrue(payload["provider"]["require_parameters"])
             self.assertNotIn("models", payload)
             return self.response()
         self.assertEqual("PMC123", f.hosted_model([], send=send))
+
+    def test_exact_dated_alias_is_accepted(self):
+        self.assertEqual("PMC123", f.hosted_model([], send=lambda *_:self.response(model="nvidia/nemotron-3.5-super-vl-20261015:free")))
 
     def test_wrong_model_rejected(self):
         with self.assertRaises(ValueError):

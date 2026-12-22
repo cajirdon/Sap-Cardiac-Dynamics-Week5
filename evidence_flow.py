@@ -19,7 +19,9 @@ from sap_cardiaca import read_data
 ROOT = Path(__file__).resolve().parent
 PMC = "https://www.ebi.ac.uk/europepmc/webservices/rest"
 MODEL = "gemma4:e4b"
-HOSTED_MODEL = "google/gemma-4-31b-it:free"
+HOSTED_MODEL = "nvidia/nemotron-3.5-super-vl:free"
+HOSTED_PROVIDER = "nvidia"
+HOSTED_VERSION = "nvidia/nemotron-3.5-super-vl-20261015"
 HOSTED_URL = "https://openrouter.ai/api/v1/chat/completions"
 _HOSTED_LOCK = Lock()
 _HOSTED_LAST = float("-inf")
@@ -62,14 +64,14 @@ def hosted_model(messages, *, send=hosted_fetch):
         _HOSTED_LAST = now
         raw = send({
             "model": HOSTED_MODEL, "stream": False, "temperature": 0,
-            "max_tokens": 128, "response_format": {"type": "json_object"},
-            "provider": {"only": ["google-ai-studio"], "allow_fallbacks": False,
+            "max_tokens": 128, "reasoning": {"enabled": False}, "response_format": {"type": "json_object"},
+            "provider": {"only": [HOSTED_PROVIDER], "allow_fallbacks": False,
                          "require_parameters": True,
                          "max_price": {"prompt": 0, "completion": 0, "request": 0}},
             "messages": messages,
         }, key)
         result = json.loads(raw)
-        if result.get("model") not in {HOSTED_MODEL, HOSTED_MODEL.removesuffix(":free")}:
+        if result.get("model") not in {HOSTED_MODEL, HOSTED_MODEL.removesuffix(":free"), HOSTED_VERSION, HOSTED_VERSION + ":free"}:
             raise ValueError("Unexpected hosted model")
         choice = result["choices"][0]
         if choice.get("finish_reason") != "stop":
