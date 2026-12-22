@@ -19,7 +19,7 @@ from sap_cardiaca import read_data
 ROOT = Path(__file__).resolve().parent
 PMC = "https://www.ebi.ac.uk/europepmc/webservices/rest"
 MODEL = "gemma4:e4b"
-HOSTED_MODEL = "google/gemma-4-26b-a4b-it:free"
+HOSTED_MODEL = "google/gemma-4-31b-it:free"
 HOSTED_URL = "https://openrouter.ai/api/v1/chat/completions"
 _HOSTED_LOCK = Lock()
 _HOSTED_LAST = float("-inf")
