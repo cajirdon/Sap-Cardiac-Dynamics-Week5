@@ -8,8 +8,9 @@ import json
 from pathlib import Path
 import re
 from time import monotonic
+from threading import Lock
 from urllib.parse import urlencode
-from urllib.request import Request, urlopen
+from urllib.request import Request, urlopen, build_opener, HTTPRedirectHandler
 from uuid import uuid4
 from xml.etree import ElementTree as ET
 
@@ -18,6 +19,73 @@ from sap_cardiaca import read_data
 ROOT = Path(__file__).resolve().parent
 PMC = "https://www.ebi.ac.uk/europepmc/webservices/rest"
 MODEL = "gemma4:e4b"
+HOSTED_MODEL = "google/gemma-4-26b-a4b-it:free"
+HOSTED_URL = "https://openrouter.ai/api/v1/chat/completions"
+_HOSTED_LOCK = Lock()
+_HOSTED_LAST = float("-inf")
+
+
+def active_model():
+    return HOSTED_MODEL if getenv("SAP_MODEL_BACKEND") == "openrouter-free" else MODEL
+
+
+class NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+
+def hosted_fetch(payload, key):
+    request = Request(HOSTED_URL, data=json.dumps(payload).encode(),
+                      headers={"Authorization": "Bearer " + key,
+                               "Content-Type": "application/json",
+                               "User-Agent": "SapCardiacDynamics/0.1"})
+    # No redirects, no credential in the URL, bounded response.
+    with build_opener(NoRedirect()).open(request, timeout=20) as response:
+        raw = response.read(131073)
+    if len(raw) > 131072:
+        raise ValueError("Model response exceeded size limit")
+    return raw
+
+
+def hosted_model(messages, *, send=hosted_fetch):
+    """One free model only; never send user input or case records."""
+    global _HOSTED_LAST
+    key = getenv("OPENROUTER_API_KEY")
+    if not key:
+        raise ValueError("Hosted model not configured")
+    if not _HOSTED_LOCK.acquire(blocking=False):
+        raise ValueError("Hosted model is busy")
+    try:
+        now = monotonic()
+        if now - _HOSTED_LAST < 3:
+            raise ValueError("Hosted model temporarily rate limited")
+        _HOSTED_LAST = now
+        raw = send({
+            "model": HOSTED_MODEL, "stream": False, "temperature": 0,
+            "max_tokens": 128, "response_format": {"type": "json_object"},
+            "provider": {"only": ["google-ai-studio"], "allow_fallbacks": False,
+                         "require_parameters": True,
+                         "max_price": {"prompt": 0, "completion": 0, "request": 0}},
+            "messages": messages,
+        }, key)
+        result = json.loads(raw)
+        if result.get("model") not in {HOSTED_MODEL, HOSTED_MODEL.removesuffix(":free")}:
+            raise ValueError("Unexpected hosted model")
+        choice = result["choices"][0]
+        if choice.get("finish_reason") != "stop":
+            raise ValueError("Hosted completion could not be verified")
+        answer = json.loads(choice["message"]["content"])
+        if not isinstance(answer, dict) or set(answer) != {"source_id"}:
+            raise ValueError("Model returned invalid evidence selection")
+        sid = answer["source_id"]
+        if sid is not None and not isinstance(sid, str):
+            raise ValueError("Invalid evidence identifier")
+        return sid
+    except (IndexError, AttributeError) as exc:
+        raise ValueError("Malformed hosted response") from exc
+    finally:
+        _HOSTED_LOCK.release()
+
 QUERY = 'TITLE_ABS:"cardiac timings" AND TITLE_ABS:echocardiography AND OPEN_ACCESS:Y'
 QUESTION = "How does echocardiography define left ventricular ejection time?"
 STOP = set("about and can could does during for how the what was when which with".split())
@@ -192,13 +260,19 @@ def local_model(local, public, role, get=fetch):
     payload = {"role": role, "question": QUESTION,
                "case_measurement_status": "not measured", "local_evidence": local,
                "verified_public_evidence": [{k: row[k] for k in ("id", "passage")} for row in public]}
+    messages = [{"role": "system", "content": prompt},
+                {"role": "user", "content": json.dumps(payload)}]
+    backend = getenv("SAP_MODEL_BACKEND", "ollama")
+    if backend == "openrouter-free":
+        return hosted_model(messages)
+    if backend != "ollama":
+        raise ValueError("Unknown model backend")
     raw = get("http://127.0.0.1:11434/api/chat", payload={
         "model": MODEL, "stream": False, "think": False,
         "format": {"type": "object", "properties": {"source_id": {"type": ["string", "null"]}},
                    "required": ["source_id"], "additionalProperties": False},
         "options": {"temperature": 0, "num_predict": 128},
-        "messages": [{"role": "system", "content": prompt},
-                     {"role": "user", "content": json.dumps(payload)}]}, timeout=24)
+        "messages": messages}, timeout=24)
     result = json.loads(raw)
     if result.get("model") != MODEL or not result.get("done") or result.get("done_reason") == "length":
         raise ValueError("Local model completion could not be verified")
@@ -239,7 +313,7 @@ def run_evidence(role, *, search=public_search, choose=local_model):
             status = "model unavailable or invalid response"
     else:
         status = "not run without verified evidence"
-    record("model evidence selection", status, tick, model=MODEL,
+    record("model evidence selection", status, tick, model=active_model(),
            offered_ids=[row["id"] for row in public], accepted_id=selected["id"] if selected else None)
     return {"run_id": run_id, "case_status": "Mechanical timing was not measured.",
             "definition": FINDING if selected else None, "selected": selected,

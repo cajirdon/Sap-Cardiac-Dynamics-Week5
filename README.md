@@ -84,3 +84,8 @@ See the [iteration history](docs/task6-iteration.md) for the router and safety c
 ## Task 7 · Handoff
 
 See the [tested guardrails and readiness checklist](docs/task7-readiness.md) and [stakeholder readout](docs/stakeholder-readout.md). The [December 21 local release preflight](docs/local-preflight.md) records fresh setup, actual HTTP and live tool checks. The application can demonstrate its safety boundaries with fictional inputs; it is not intended for clinical use. Retain verified sources and deterministic facts; expand independently authored evaluation families before considering broader deployment.
+
+
+## Hosted review candidate
+
+See [hosted review](docs/hosted-review.md) for restrictions, setup and release gates. No hosted inference result is claimed by this candidate.

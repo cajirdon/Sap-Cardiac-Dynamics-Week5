@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: sap-cardiac-dynamics-week5
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m uvicorn web_app:app --host 0.0.0.0 --port $PORT --workers 1 --no-access-log
+    healthCheckPath: /healthz
+    autoDeployTrigger: off
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.13
+      - key: SAP_MODEL_BACKEND
+        value: openrouter-free
+      - key: OPENROUTER_API_KEY
+        sync: false

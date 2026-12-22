@@ -1,5 +1,6 @@
 """English-only local preview with a bounded live-evidence exercise."""
 from html import escape
+from os import getenv
 from pathlib import Path
 import re
 from uuid import uuid4
@@ -61,6 +62,10 @@ def explain(question, role, selected):
         return "No stair-climbing assessment was recorded. The report and the simulation do not establish how this person would manage stairs."
     return "Individual treatment recommendations are outside the scope of this educational tool."
 
+@app.get("/healthz")
+def health():
+    return {"status": "ok"}
+
 @app.get("/styles.css")
 def styles():
     css = (Path(__file__).parent / "web" / "styles.css").read_text(encoding="utf-8")
@@ -97,7 +102,7 @@ def home(request: Request, role: str = "", case_id: str = "", question: str = ""
 <div class="response"><h3>{escape(label)}</h3><p>{escape(explain(question,role,selected))}</p>{evidence(ids)}</div></section>
 <p><a href="/evidence?{escape(urlencode({'role':role, 'case_id':case_id}))}">Run the live literature exercise for Case {case_id[-1]}</a></p>
 <p><a href="/conversation?{escape(urlencode({'role':role}))}">Try a two-turn conversation</a></p>
-<footer>Local preview · Fictional cases only · Preset explanations above</footer>
+<footer>Educational prototype · Fictional cases only · Preset explanations above</footer>
 </main></body></html>"""
     response = HTMLResponse(page, headers=HEADERS)
     for key, value in (("sap_cd_role", role), ("sap_cd_case", case_id)):
@@ -117,7 +122,8 @@ def literature_panel(result):
 def literature_trace(result):
     events = "".join(f'<li><strong>{escape(e["stage"])}</strong>: {escape(e["status"])}'
                      f' ({e["elapsed_ms"]} ms) · <code>{escape(e["event_id"])}</code>'
-                     f'<p>{escape(", ".join(e.get("ids", e.get("offered_ids", []))))}</p></li>'
+                     f'<p>{escape(", ".join(e.get("ids", e.get("offered_ids", []))))}</p>'
+                     f'<p>{escape(e.get("model", ""))}</p></li>'
                      for e in result["trace"])
     query = result["trace"][1]["query"]
     return (f'<p>Public query (no case details): <code>{escape(query)}</code></p>'
