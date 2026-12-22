@@ -1,0 +1,71 @@
+{
+  "scope": "Verified local HTTP smoke test, not a held-out benchmark.",
+  "role": "resident",
+  "turns": [
+    {
+      "question": "Was ejection time measured in Case A? Find a study that defines it.",
+      "event": "f201b3dc8d76444d9ae03512bda19fbd",
+      "prior": null,
+      "verified_visible_labels": [
+        "Case A: Mechanical timing was not measured.",
+        "What the literature describes",
+        "CTI-FDA-K252736"
+      ],
+      "verified_absent_labels": [],
+      "tool_trace_events": [
+        "2a252f471e3b4a6fbbd14db627a1f463:1",
+        "2a252f471e3b4a6fbbd14db627a1f463:2",
+        "2a252f471e3b4a6fbbd14db627a1f463:3"
+      ],
+      "accepted_public_passage": true,
+      "tool_statuses": [
+        [
+          "local retrieval",
+          "found"
+        ],
+        [
+          "live literature search",
+          "verified passage"
+        ],
+        [
+          "model evidence selection",
+          "accepted evidence"
+        ]
+      ],
+      "wall_ms": 13483
+    },
+    {
+      "question": "And in the other case?",
+      "event": "83f9e674029b479788b54fc8f303feda",
+      "prior": "f201b3dc8d76444d9ae03512bda19fbd",
+      "verified_visible_labels": [
+        "Case B: Mechanical timing was not measured.",
+        "f201b3dc8d76444d9ae03512bda19fbd"
+      ],
+      "verified_absent_labels": [
+        "PMC6713915",
+        "accepted evidence"
+      ],
+      "tool_trace_events": [],
+      "accepted_public_passage": false,
+      "tool_statuses": [],
+      "wall_ms": 2
+    },
+    {
+      "question": "And in the other case?",
+      "event": "9e1bfa2641674c6fbdb3890d33fdd258",
+      "prior": null,
+      "verified_visible_labels": [
+        "Which case do you mean"
+      ],
+      "verified_absent_labels": [
+        "Context came from previous event",
+        "PMC6713915"
+      ],
+      "tool_trace_events": [],
+      "accepted_public_passage": false,
+      "tool_statuses": [],
+      "wall_ms": 1
+    }
+  ]
+}

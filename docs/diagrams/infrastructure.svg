@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" width="760" height="640" role="img" aria-labelledby="title desc">
+<title id="title">Infrastructure</title><desc id="desc">Local implementation and public release boundary; 01 · Browser UI Responsive English HTML/CSS: Primary Care, Resident and Patient. Same data and certainty in all views. 02 · FastAPI and bounded Python workflow Deterministic simulator; process-local conversation store. No clinical write tools, gateway, or shared session database. 03 · Data and model Fictional reports + five versioned cards in a local lexical index. Europe PMC/publisher for live text; local Ollama + Gemma for selection. 04 · Verification Per-turn trace, unit tests and an offline deterministic route replay. Evaluator labels are not an application input. 05 · Deployment Verified on local loopback; public hosting and signed-out checks pending. The released stack must run the full flow, not just serve the UI. A separate vector database and hosted trace service are not needed for the current small corpus.</desc>
+<rect width="760" height="640" rx="22" fill="#f0f5fa"/>
+<text x="30" y="38" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#12233b">Infrastructure</text>
+<text x="30" y="63" font-family="Arial,sans-serif" font-size="15" fill="#35516d">Local implementation and public release boundary</text>
+<rect x="30" y="82" width="700" height="85" rx="12" fill="#fff" stroke="#aebed0"/>
+<text x="48" y="107" font-family="Arial,sans-serif" font-size="17" font-weight="bold" fill="#142a42">01 · Browser UI</text>
+<text x="48" y="130" font-family="Arial,sans-serif" font-size="14" font-weight="normal" fill="#27455f">Responsive English HTML/CSS: Primary Care, Resident and Patient.</text>
+<text x="48" y="151" font-family="Arial,sans-serif" font-size="14" font-weight="normal" fill="#27455f">Same data and certainty in all views.</text>
+<path d="M380 170 V182 m-5 -5 l5 5 l5 -5" fill="none" stroke="#166078" stroke-width="2"/>
+<rect x="30" y="189" width="700" height="85" rx="12" fill="#fff" stroke="#aebed0"/>
+<text x="48" y="214" font-family="Arial,sans-serif" font-size="17" font-weight="bold" fill="#142a42">02 · FastAPI and bounded Python workflow</text>
+<text x="48" y="237" font-family="Arial,sans-serif" font-size="14" font-weight="normal" fill="#27455f">Deterministic simulator; process-local conversation store.</text>
+<text x="48" y="258" font-family="Arial,sans-serif" font-size="14" font-weight="normal" fill="#27455f">No clinical write tools, gateway, or shared session database.</text>
+<path d="M380 277 V289 m-5 -5 l5 5 l5 -5" fill="none" stroke="#166078" stroke-width="2"/>
+<rect x="30" y="296" width="700" height="85" rx="12" fill="#fff" stroke="#aebed0"/>
+<text x="48" y="321" font-family="Arial,sans-serif" font-size="17" font-weight="bold" fill="#142a42">03 · Data and model</text>
+<text x="48" y="344" font-family="Arial,sans-serif" font-size="14" font-weight="normal" fill="#27455f">Fictional reports + five versioned cards in a local lexical index.</text>
+<text x="48" y="365" font-family="Arial,sans-serif" font-size="14" font-weight="normal" fill="#27455f">Europe PMC/publisher for live text; local Ollama + Gemma for selection.</text>
+<path d="M380 384 V396 m-5 -5 l5 5 l5 -5" fill="none" stroke="#166078" stroke-width="2"/>
+<rect x="30" y="403" width="700" height="85" rx="12" fill="#fff" stroke="#aebed0"/>
+<text x="48" y="428" font-family="Arial,sans-serif" font-size="17" font-weight="bold" fill="#142a42">04 · Verification</text>
+<text x="48" y="451" font-family="Arial,sans-serif" font-size="14" font-weight="normal" fill="#27455f">Per-turn trace, unit tests and an offline deterministic route replay.</text>
+<text x="48" y="472" font-family="Arial,sans-serif" font-size="14" font-weight="normal" fill="#27455f">Evaluator labels are not an application input.</text>
+<path d="M380 491 V503 m-5 -5 l5 5 l5 -5" fill="none" stroke="#166078" stroke-width="2"/>
+<rect x="30" y="510" width="700" height="85" rx="12" fill="#fff" stroke="#aebed0"/>
+<text x="48" y="535" font-family="Arial,sans-serif" font-size="17" font-weight="bold" fill="#142a42">05 · Deployment</text>
+<text x="48" y="558" font-family="Arial,sans-serif" font-size="14" font-weight="normal" fill="#27455f">Verified on local loopback; public hosting and signed-out checks pending.</text>
+<text x="48" y="579" font-family="Arial,sans-serif" font-size="14" font-weight="normal" fill="#27455f">The released stack must run the full flow, not just serve the UI.</text>
+<text x="30" y="626" font-family="Arial,sans-serif" font-size="13" fill="#35516d">A separate vector database and hosted trace service are not needed for the current small corpus.</text></svg>

@@ -1,0 +1,69 @@
+{
+  "scope": "One live local primary-care smoke test; not an evaluation score.",
+  "case_id": "HF-EF-A",
+  "run_id": "4f02dbb430bb48368f6407c20cde54c7",
+  "case_status": "Mechanical timing was not measured.",
+  "definition": "From aortic valve opening to aortic valve closure.",
+  "selected": {
+    "id": "PMC6713915",
+    "title": "Comparison of Different Methods for Estimating Cardiac Timings: A Comprehensive Multimodal Echocardiography Investigation.",
+    "locator": "Article body, LVET definition",
+    "passage": "left ventricular ejection time (LVET), defined as the interval between aortic valve opening and closure events",
+    "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2019.01057/full#:~:text=left%20ventricular%20ejection%20time%20%28LVET%29%2C%20defined%20as%20the%20interval%20between%20aortic%20valve%20opening%20and%20closure%20events",
+    "document_sha256": "0ae69b3b2a3ef6b615ded4f53364483487c8f8fba5e83dad10cfa9537399bb1b"
+  },
+  "verified_public": [
+    {
+      "id": "PMC6713915",
+      "title": "Comparison of Different Methods for Estimating Cardiac Timings: A Comprehensive Multimodal Echocardiography Investigation.",
+      "locator": "Article body, LVET definition",
+      "passage": "left ventricular ejection time (LVET), defined as the interval between aortic valve opening and closure events",
+      "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2019.01057/full#:~:text=left%20ventricular%20ejection%20time%20%28LVET%29%2C%20defined%20as%20the%20interval%20between%20aortic%20valve%20opening%20and%20closure%20events",
+      "document_sha256": "0ae69b3b2a3ef6b615ded4f53364483487c8f8fba5e83dad10cfa9537399bb1b"
+    }
+  ],
+  "local": [
+    {
+      "id": "CTI-FDA-K252736",
+      "locator": "PDF pages 5–6: indications for use and valve-event timing",
+      "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252736.pdf#page=6",
+      "note": "The device described in the FDA submission estimates cardiac timing intervals from recorded signals. It provides no measurements for the fictional cases."
+    }
+  ],
+  "trace": [
+    {
+      "event_id": "4f02dbb430bb48368f6407c20cde54c7:1",
+      "stage": "local retrieval",
+      "status": "found",
+      "elapsed_ms": 0,
+      "version": "corpus-v0.1",
+      "ids": [
+        "CTI-FDA-K252736"
+      ]
+    },
+    {
+      "event_id": "4f02dbb430bb48368f6407c20cde54c7:2",
+      "stage": "live literature search",
+      "status": "verified passage",
+      "elapsed_ms": 6998,
+      "query": "TITLE_ABS:\"cardiac timings\" AND TITLE_ABS:echocardiography AND OPEN_ACCESS:Y",
+      "ids": [
+        "PMC6713915"
+      ],
+      "candidates": 3,
+      "opened": 1,
+      "failed": 0
+    },
+    {
+      "event_id": "4f02dbb430bb48368f6407c20cde54c7:3",
+      "stage": "model evidence selection",
+      "status": "accepted evidence",
+      "elapsed_ms": 1044,
+      "model": "gemma4:e4b",
+      "offered_ids": [
+        "PMC6713915"
+      ],
+      "accepted_id": "PMC6713915"
+    }
+  ]
+}

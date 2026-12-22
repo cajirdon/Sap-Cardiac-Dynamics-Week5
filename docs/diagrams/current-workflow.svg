@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 533" width="760" height="533" role="img" aria-labelledby="title desc">
+<title id="title">Current state</title><desc id="desc">How the primary-care physician reviews a limited report; 01 · Reconstruct the clinical timeline Tools: presenting concern, clinical history and prior reports. Friction: in the walkthrough, the original report and context were missing. 02 · Interpret recent tests together Tools: original study and other recent tests. Friction: an isolated result does not explain the full case. 03 · Check whether new evidence changes the assessment Tools: targeted literature search and primary sources. Friction: a paper may explain a method without describing this person. 04 · Choose what evidence would resolve the uncertainty Tools: clinical judgment and targeted additional review or tests. Friction: which missing information would change the management plan? One clinician’s reported workflow; not an observed time-and-motion study.</desc>
+<rect width="760" height="533" rx="22" fill="#f0f5fa"/>
+<text x="30" y="38" font-family="Arial,sans-serif" font-size="26" font-weight="bold" fill="#12233b">Current state</text>
+<text x="30" y="63" font-family="Arial,sans-serif" font-size="15" fill="#35516d">How the primary-care physician reviews a limited report</text>
+<rect x="30" y="82" width="700" height="85" rx="12" fill="#fff" stroke="#aebed0"/>
+<text x="48" y="107" font-family="Arial,sans-serif" font-size="17" font-weight="bold" fill="#142a42">01 · Reconstruct the clinical timeline</text>
+<text x="48" y="130" font-family="Arial,sans-serif" font-size="14" font-weight="normal" fill="#27455f">Tools: presenting concern, clinical history and prior reports.</text>
+<text x="48" y="151" font-family="Arial,sans-serif" font-size="14" font-weight="normal" fill="#27455f">Friction: in the walkthrough, the original report and context were missing.</text>
+<path d="M380 170 V182 m-5 -5 l5 5 l5 -5" fill="none" stroke="#166078" stroke-width="2"/>
+<rect x="30" y="189" width="700" height="85" rx="12" fill="#fff" stroke="#aebed0"/>
+<text x="48" y="214" font-family="Arial,sans-serif" font-size="17" font-weight="bold" fill="#142a42">02 · Interpret recent tests together</text>
+<text x="48" y="237" font-family="Arial,sans-serif" font-size="14" font-weight="normal" fill="#27455f">Tools: original study and other recent tests.</text>
+<text x="48" y="258" font-family="Arial,sans-serif" font-size="14" font-weight="normal" fill="#27455f">Friction: an isolated result does not explain the full case.</text>
+<path d="M380 277 V289 m-5 -5 l5 5 l5 -5" fill="none" stroke="#166078" stroke-width="2"/>
+<rect x="30" y="296" width="700" height="85" rx="12" fill="#fff" stroke="#aebed0"/>
+<text x="48" y="321" font-family="Arial,sans-serif" font-size="17" font-weight="bold" fill="#142a42">03 · Check whether new evidence changes the assessment</text>
+<text x="48" y="344" font-family="Arial,sans-serif" font-size="14" font-weight="normal" fill="#27455f">Tools: targeted literature search and primary sources.</text>
+<text x="48" y="365" font-family="Arial,sans-serif" font-size="14" font-weight="normal" fill="#27455f">Friction: a paper may explain a method without describing this person.</text>
+<path d="M380 384 V396 m-5 -5 l5 5 l5 -5" fill="none" stroke="#166078" stroke-width="2"/>
+<rect x="30" y="403" width="700" height="85" rx="12" fill="#fff" stroke="#aebed0"/>
+<text x="48" y="428" font-family="Arial,sans-serif" font-size="17" font-weight="bold" fill="#142a42">04 · Choose what evidence would resolve the uncertainty</text>
+<text x="48" y="451" font-family="Arial,sans-serif" font-size="14" font-weight="normal" fill="#27455f">Tools: clinical judgment and targeted additional review or tests.</text>
+<text x="48" y="472" font-family="Arial,sans-serif" font-size="14" font-weight="normal" fill="#27455f">Friction: which missing information would change the management plan?</text>
+<text x="30" y="519" font-family="Arial,sans-serif" font-size="13" fill="#35516d">One clinician’s reported workflow; not an observed time-and-motion study.</text></svg>

@@ -1,0 +1,31 @@
+{
+  "version": "cases-v0.1",
+  "cases": [
+    {
+      "id": "HF-EF-A",
+      "family_id": "hf_same_ef",
+      "report": {
+        "ef_pct": 45.8
+      },
+      "simulation": {
+        "edv_ml": 120,
+        "v0_ml": 10,
+        "ees_mmhg_per_ml": 1.6,
+        "ea_mmhg_per_ml": 1.6
+      }
+    },
+    {
+      "id": "HF-EF-B",
+      "family_id": "hf_same_ef",
+      "report": {
+        "ef_pct": 45.8
+      },
+      "simulation": {
+        "edv_ml": 120,
+        "v0_ml": 10,
+        "ees_mmhg_per_ml": 2.4,
+        "ea_mmhg_per_ml": 2.4
+      }
+    }
+  ]
+}
