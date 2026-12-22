@@ -1,6 +1,8 @@
-# Sap | Cardiac Dynamics
+# Sap | Heart Failure Companion
 
-An English-language, fictional-case educational prototype for the AIE11 Certification Challenge. **[Public educational demo](https://sap-cardiac-dynamics-week5.onrender.com/) is live; see the [public verification receipt](docs/nvidia-live-receipt.md). Anonymous repository access and user-reported iPhone Safari access are confirmed; recorded demo and formal submission remain separate gates.** The application does not diagnose, prescribe, predict individual function, or connect to patient records.
+**Extension candidate:** broadened the original Cardiac Dynamics educational prototype with a 15-topic evidence library, role-specific free-text educational queries, a progressive fictional vignette, and an interactive one-factor sensitivity lab. See [extension report and verification](docs/heart-failure-companion.md). The prior public release receipt below refers to the original candidate, not this extension until independently deployed and checked.
+
+The prior release, Sap | Cardiac Dynamics, is an English-language fictional-case educational prototype for the AIE11 Certification Challenge. **[Public educational demo](https://sap-cardiac-dynamics-week5.onrender.com/) is live; see the [public verification receipt](docs/nvidia-live-receipt.md). Anonymous repository access and user-reported iPhone Safari access are confirmed; recorded demo and formal submission remain separate gates.** The application does not diagnose, prescribe, predict individual function, or connect to patient records.
 
 ## Run locally
 
@@ -15,7 +17,7 @@ make eval PYTHON=.venv/bin/python
 
 Open [the local app](http://127.0.0.1:8769/) on the same computer. For **live literature**, start Ollama separately and run `ollama pull gemma4:e4b` if the model is not already present. The initial model download is a separate prerequisite and is not included in app startup timing. The model service must be reachable locally at port 11434; do not expose it directly. The baseline retriever is enabled without setting any environment variables; [.env.example](.env.example) documents the optional comparison setting. If the model or Internet is unavailable, you can still use the simulator; the live route declares that it could not verify a literature answer.
 
-**Two-minute walkthrough:** select any role and compare the two fictional cases. Both report 45.8% ejection fraction; both models simulate 55 mL stroke volume. Their simulated end-systolic pressures are 88 and 132 mmHg, not patient or cuff readings. Both model inputs change together, so the comparison does not isolate one parameter. Open **Try a two-turn conversation**, ask **Was ejection time measured in Case A? Find a study that defines it.** and expand **Inspect this turn**. Then ask **And in the other case?**. The app should resolve Case B without reusing the earlier citation or searching again. In a fresh session, the follow-up asks for clarification. If the paper or model fails, the app still labels timing **not measured**.
+**Original two-minute Cardiac Dynamics walkthrough (still supported):** select any role and compare the two fictional cases. Both report 45.8% ejection fraction; both models simulate 55 mL stroke volume. Their simulated end-systolic pressures are 88 and 132 mmHg, not patient or cuff readings. Both model inputs change together, so the comparison does not isolate one parameter. Open **Try a two-turn conversation**, ask **Was ejection time measured in Case A? Find a study that defines it.** and expand **Inspect this turn**. Then ask **And in the other case?**. The app should resolve Case B without reusing the earlier citation or searching again. In a fresh session, the follow-up asks for clarification. If the paper or model fails, the app still labels timing **not measured**.
 
 ## Task 1 · Problem, user and success criteria
 

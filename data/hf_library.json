@@ -1,0 +1,709 @@
+{
+  "version": "hf-education-2026-12-22",
+  "sources": {
+    "ESC26": {
+      "title": "2026 ESC Guidelines for management of heart failure",
+      "url": "https://doi.org/10.1093/eurheartj/ehag100",
+      "date": "2026-08-28"
+    },
+    "ESC26-C": {
+      "title": "Correction to 2026 ESC heart failure guidelines",
+      "url": "https://doi.org/10.1093/eurheartj/ehag1025",
+      "date": "2026-12-21"
+    },
+    "AHA-OVERVIEW": {
+      "title": "American Heart Association · Heart failure explained",
+      "url": "https://www.heart.org/en/health-topics/heart-failure/heart-failure-explained",
+      "date": "accessed 2026-12-22"
+    },
+    "AHA-TESTS": {
+      "title": "American Heart Association · Diagnosing heart failure",
+      "url": "https://www.heart.org/en/health-topics/heart-failure/diagnosing-heart-failure",
+      "date": "accessed 2026-12-22"
+    },
+    "AHA-EF": {
+      "title": "American Heart Association · Ejection fraction measurement",
+      "url": "https://www.heart.org/en/health-topics/heart-failure/diagnosing-heart-failure/ejection-fraction-heart-failure-measurement",
+      "date": "accessed 2026-12-22"
+    },
+    "AHA-SYMPTOMS": {
+      "title": "American Heart Association · Warning signs",
+      "url": "https://www.heart.org/en/health-topics/heart-failure/warning-signs-of-heart-failure",
+      "date": "accessed 2026-12-22"
+    },
+    "AHA-CHANGES": {
+      "title": "American Heart Association · Physical changes to report",
+      "url": "https://www.heart.org/en/health-topics/heart-failure/living-with-heart-failure-and-managing-advanced-hf/physical-changes-to-report-for-heart-failure",
+      "date": "2025-06-17"
+    },
+    "AHA-MEDS": {
+      "title": "American Heart Association · Heart failure medicines",
+      "url": "https://www.heart.org/en/health-topics/heart-failure/treatment-options-for-heart-failure/medications-used-to-treat-heart-failure",
+      "date": "accessed 2026-12-22"
+    },
+    "AHA-LIFE": {
+      "title": "American Heart Association · Lifestyle changes",
+      "url": "https://www.heart.org/en/health-topics/heart-failure/treatment-options-for-heart-failure/lifestyle-changes-for-heart-failure",
+      "date": "accessed 2026-12-22"
+    },
+    "AHA-NUMBERS": {
+      "title": "American Heart Association · Know your heart health numbers",
+      "url": "https://www.heart.org/en/health-topics/heart-failure/heart-failure-tools-resources/know-your-heart-health-numbers",
+      "date": "accessed 2026-12-22"
+    },
+    "AHA-QUESTIONS": {
+      "title": "American Heart Association · Questions for your doctor",
+      "url": "https://www.heart.org/en/health-topics/heart-failure/heart-failure-questions-to-ask-your-doctor",
+      "date": "accessed 2026-12-22"
+    },
+    "AHA-TYPES": {
+      "title": "American Heart Association · Types of heart failure",
+      "url": "https://www.heart.org/en/health-topics/heart-failure/what-is-heart-failure/types-of-heart-failure",
+      "date": "accessed 2026-12-22"
+    }
+  },
+  "cards": [
+    {
+      "id": "HF-01",
+      "title": "What heart failure means",
+      "tags": [
+        "what is heart failure",
+        "what does heart failure mean",
+        "heart stopped",
+        "heart failure definition",
+        "explain heart failure",
+        "heart failure meaning",
+        "what is hf",
+        "hf definition",
+        "heart not pumping",
+        "weak heart",
+        "syndrome of heart failure",
+        "heart failure mean",
+        "heart failure syndrome",
+        "heart failure means"
+      ],
+      "summary": "Heart failure is a clinical syndrome in which cardiac dysfunction interferes with the body's circulation; it is not the same as cardiac arrest.",
+      "roles": {
+        "primary_care": "Distinguish the syndrome from an isolated abnormal echocardiogram. Review clinical history, symptoms, signs, objective cardiac findings and alternative explanations.",
+        "resident": "Relate inadequate forward flow and/or raised filling pressure to symptoms. Explain how either can coexist with a preserved fraction of volume ejected.",
+        "patient": "The heart is still beating. It may not fill or pump as effectively as the body needs. The cause, severity and treatment vary from person to person."
+      },
+      "limit": "The name alone does not tell us your cause, stage, or prognosis.",
+      "refs": [
+        [
+          "ESC26",
+          "Sections 3 and 13: definition and classification"
+        ],
+        [
+          "AHA-OVERVIEW",
+          "What heart failure means"
+        ]
+      ]
+    },
+    {
+      "id": "HF-02",
+      "title": "Phenotypes, ejection fraction and stages",
+      "tags": [
+        "ejection fraction",
+        "ef",
+        "lvef",
+        "hfref",
+        "hfpef",
+        "hfmref",
+        "preserved",
+        "reduced",
+        "phenotype",
+        "classification",
+        "stage",
+        "staging",
+        "systolic",
+        "diastolic",
+        "phenotypes",
+        "stages"
+      ],
+      "summary": "Ejection fraction describes the proportion of filled ventricular blood expelled per beat. The 2026 ESC framework uses a threshold of 50% to distinguish reduced from preserved EF phenotypes, alongside HF manifestations and objective findings; stages A–D describe disease progression, not the fraction alone.",
+      "roles": {
+        "primary_care": "Interpret the original echo and objective clinical findings together. Note which guideline version supplied the phenotype terminology before applying it.",
+        "resident": "Compare phenotype with stage and functional limitation; an EF value does not specify filling pressure, contractility, mechanism or functional capacity. Earlier classifications may name a mildly reduced category separately.",
+        "patient": "A percentage describes how much blood leaves the main pumping chamber on each beat. Even a preserved number does not rule out heart failure."
+      },
+      "limit": "No individual classification from a single number or invented measurements. International guidance is not a locally validated diagnostic rule.",
+      "refs": [
+        [
+          "ESC26",
+          "Section 13: new classifications"
+        ],
+        [
+          "AHA-EF",
+          "Ejection fraction as part of diagnosis"
+        ]
+      ]
+    },
+    {
+      "id": "HF-03",
+      "title": "Initial diagnostic evaluation",
+      "tags": [
+        "diagnosis",
+        "diagnostic",
+        "diagnose",
+        "initial workup",
+        "workup",
+        "investigate",
+        "suspected",
+        "initial assessment",
+        "which tests",
+        "what tests",
+        "first tests",
+        "clinical assessment",
+        "confirmation",
+        "confirm heart failure",
+        "tests",
+        "investigations",
+        "diagnostic tests",
+        "clinical workup",
+        "diagnostic pathway",
+        "diagnostic evaluation",
+        "test for",
+        "investigation"
+      ],
+      "summary": "An initial evaluation combines symptoms and history, examination, natriuretic peptides, ECG and echocardiography; other investigations help investigate causes and comorbidity.",
+      "roles": {
+        "primary_care": "Check symptom chronology, vital signs and examination, previous cardiac records, medication history, ECG, natriuretic peptide results and the original echo. Identify missing evidence rather than assume a finding.",
+        "resident": "Build a differential diagnosis first. Explain what each test would establish or exclude, then reconcile discordant results with the clinical picture.",
+        "patient": "The clinician combines your story, physical examination, blood tests and pictures of the heart to understand whether heart failure is present."
+      },
+      "limit": "An educational investigation framework, not an order set or diagnosis of a real case.",
+      "refs": [
+        [
+          "ESC26",
+          "Section 5: diagnosis of chronic HF; Section 13"
+        ],
+        [
+          "AHA-TESTS",
+          "History and diagnostic tests"
+        ]
+      ]
+    },
+    {
+      "id": "HF-04",
+      "title": "Natriuretic peptides (BNP and NT-proBNP)",
+      "tags": [
+        "bnp",
+        "nt probnp",
+        "nt-probnp",
+        "natriuretic",
+        "peptides",
+        "blood marker",
+        "biomarker",
+        "blood test",
+        "laboratory marker",
+        "blood tests",
+        "pro bnp",
+        "natriuretic peptide"
+      ],
+      "summary": "BNP and NT-proBNP help evaluate suspected HF and reflect cardiac stress. A result requires clinical context, including the presentation and factors that affect concentrations.",
+      "roles": {
+        "primary_care": "Review the exact assay, unit, timing, renal function and clinical context. The 2026 ESC guideline's decompensated-HF threshold unit was corrected; consult the corrected source before applying any threshold.",
+        "resident": "Explain why an elevated peptide is not disease-specific and why phenotype and comorbidities can influence interpretation. Separate chronic and decompensated pathways.",
+        "patient": "These blood tests can help tell a care team whether the heart is under strain. A number alone cannot say what caused the problem."
+      },
+      "limit": "No numeric thresholds or interpretation of personal test values in this prototype.",
+      "refs": [
+        [
+          "ESC26",
+          "Sections 5 and 7: diagnosis and decompensation"
+        ],
+        [
+          "ESC26-C",
+          "Correction of BNP unit in section 7.2 and Figure 11"
+        ],
+        [
+          "AHA-TESTS",
+          "Blood tests"
+        ]
+      ]
+    },
+    {
+      "id": "HF-05",
+      "title": "Echocardiography and structural findings",
+      "tags": [
+        "echo",
+        "echocardiogram",
+        "echocardiography",
+        "ultrasound",
+        "valve",
+        "valvular",
+        "chamber",
+        "wall motion",
+        "imaging",
+        "cardiac structure",
+        "heart scan",
+        "heart ultrasound",
+        "echocardio",
+        "structural abnormalities"
+      ],
+      "summary": "Echocardiography helps characterize cardiac structure, ventricular function, valves and HF phenotype. Additional imaging may help identify the underlying cause.",
+      "roles": {
+        "primary_care": "Open the full report: check study date, image quality, EF method, chamber dimensions, valve findings and comparison with prior studies. Missing observations are not normal observations.",
+        "resident": "Distinguish chamber volume, valve dysfunction and wall-motion patterns from a model's assumed parameters. Compare original reports before inferring change.",
+        "patient": "An echo uses ultrasound to show the heart and its valves moving. Ask what the report actually measured and what remained uncertain."
+      },
+      "limit": "The simulator cannot replace imaging or create missing measurements.",
+      "refs": [
+        [
+          "ESC26",
+          "Section 5: diagnostic imaging"
+        ],
+        [
+          "AHA-TESTS",
+          "Echocardiography"
+        ]
+      ]
+    },
+    {
+      "id": "HF-06",
+      "title": "Possible causes and alternative explanations",
+      "tags": [
+        "cause",
+        "causes",
+        "etiology",
+        "aetiology",
+        "etiologies",
+        "differential",
+        "ischemic",
+        "ischaemic",
+        "coronary",
+        "cardiomyopathy",
+        "hypertension",
+        "arrhythmia",
+        "myocardial",
+        "valvular origin",
+        "underlying cause",
+        "differential diagnosis",
+        "why does heart failure happen"
+      ],
+      "summary": "HF may result from several cardiovascular disorders. Assessing aetiology can identify treatable causes; symptoms such as breathlessness also have noncardiac explanations.",
+      "roles": {
+        "primary_care": "Review prior infarction, blood pressure history, rhythm, valve findings, medication exposures and other conditions. Identify which tests or specialist assessment would change the working hypothesis.",
+        "resident": "Compare ischaemic, valvular, myocardial and rhythm-related mechanisms; test competing explanations instead of equating an EF with a cause.",
+        "patient": "Heart failure can have several causes, including problems with blood supply, valves, rhythm or heart muscle. A clinician looks at your history and tests to find which applies."
+      },
+      "limit": "No aetiology can be assigned to the two fictional simulator cases from EF alone.",
+      "refs": [
+        [
+          "ESC26",
+          "Sections 4–5 and 13: prevention and aetiology assessment"
+        ],
+        [
+          "AHA-OVERVIEW",
+          "Causes and diagnosis"
+        ]
+      ]
+    },
+    {
+      "id": "HF-07",
+      "title": "Congestion and common symptoms",
+      "tags": [
+        "congestion",
+        "edema",
+        "oedema",
+        "swelling",
+        "breathlessness",
+        "dyspnea",
+        "dyspnoea",
+        "orthopnea",
+        "orthopnoea",
+        "fatigue",
+        "shortness of breath",
+        "ankles",
+        "fluid retention",
+        "breathing",
+        "symptom",
+        "symptoms",
+        "perfusion",
+        "fluid buildup",
+        "swollen",
+        "swell",
+        "short of breath",
+        "breathless",
+        "swollen ankles",
+        "swollen legs",
+        "fluid overload",
+        "swollen feet",
+        "tiredness",
+        "tired",
+        "unable to lie flat",
+        "difficulty breathing"
+      ],
+      "summary": "Fluid accumulation and inefficient circulation may contribute to breathlessness, swelling and fatigue. Symptoms can vary and are not unique to HF.",
+      "roles": {
+        "primary_care": "Assess the timing and trajectory of symptoms, exertional versus resting limitation, weight trends and examination; sudden or severe deterioration requires clinical assessment.",
+        "resident": "Distinguish congestion from impaired perfusion. Explain why symptoms, clinical measurements and alternative causes need to be considered together.",
+        "patient": "Fluid can build up in the lungs or tissues, making breathing harder or ankles swell. Tiredness can limit daily activities. Tell the care team about new or worsening symptoms."
+      },
+      "limit": "This cannot determine a person's current fluid status or exclude urgent illness.",
+      "refs": [
+        [
+          "AHA-SYMPTOMS",
+          "Common signs and symptoms"
+        ],
+        [
+          "AHA-CHANGES",
+          "New or worsening symptoms"
+        ]
+      ]
+    },
+    {
+      "id": "HF-08",
+      "title": "Treatment principles and medicine classes",
+      "tags": [
+        "treatment",
+        "therapy",
+        "therapies",
+        "medicine",
+        "medicines",
+        "medication",
+        "medications",
+        "drug",
+        "drugs",
+        "gdmt",
+        "fmt",
+        "sglt2",
+        "arni",
+        "ace inhibitor",
+        "beta blocker",
+        "mra",
+        "diuretic",
+        "diuretics",
+        "meds",
+        "foundational therapy",
+        "foundational medical therapy",
+        "medication classes",
+        "treat",
+        "treatment options",
+        "water pill",
+        "water pills"
+      ],
+      "summary": "Treatment depends on phenotype, severity, cause, coexisting conditions and preferences. The 2026 ESC guideline distinguishes foundational medical therapy, additional medical therapy and guideline-directed interventions.",
+      "roles": {
+        "primary_care": "The ESC 2026 foundational classes differ by phenotype: for reduced EF, ARNI or ACE inhibitor (ARB if intolerant), beta blocker, MRA and SGLT2 inhibitor; for preserved EF, the guideline lists SGLT2 inhibitors and MRAs. Review the source table, blood pressure, kidney function, electrolytes and contraindications with the treating team.",
+        "resident": "Contrast phenotype-specific foundational therapy (ARNI/ACE inhibitor or ARB, beta blocker, MRA, SGLT2 inhibitor in reduced EF; SGLT2 inhibitor and MRA in preserved EF) with additional therapies. Compare evidence for admissions, survival and symptoms. Do not infer eligibility from EF alone.",
+        "patient": "Some medicines reduce strain on the heart, some help remove excess fluid and others can lower the chance of future problems. Your care team decides which combination is appropriate."
+      },
+      "limit": "Educational overview only. No selection, dosing, start, stop or change of a personal medication.",
+      "refs": [
+        [
+          "ESC26",
+          "Section 6 and Section 13: chronic HF treatment"
+        ],
+        [
+          "AHA-MEDS",
+          "Medicine classes and roles"
+        ]
+      ]
+    },
+    {
+      "id": "HF-09",
+      "title": "Monitoring and daily measurements",
+      "tags": [
+        "monitor",
+        "monitoring",
+        "daily",
+        "weight",
+        "weight gain",
+        "scale",
+        "weigh",
+        "blood pressure",
+        "pulse",
+        "heart rate",
+        "track",
+        "tracking",
+        "symptom diary",
+        "fluid intake",
+        "follow symptoms",
+        "keep track",
+        "monitor at home",
+        "home monitoring",
+        "daily weights",
+        "bp"
+      ],
+      "summary": "Follow-up can incorporate symptom and weight trends and agreed measures such as blood pressure and heart rate. The care team sets individual thresholds and response plans.",
+      "roles": {
+        "primary_care": "Compare trends with the patient's documented baseline, measurement conditions and symptom trajectory. Record a change and its review separately from whether an action was completed.",
+        "resident": "Consider whether a trend represents fluid change, measurement variation or another cause. A single reading is not a longitudinal trajectory.",
+        "patient": "Ask your care team what to record, when to weigh yourself and which changes they want you to report. Use the same conditions for measurements where possible."
+      },
+      "limit": "No personal threshold, monitoring diagnosis or advice to change medicines from a number.",
+      "refs": [
+        [
+          "AHA-NUMBERS",
+          "Track heart-health measurements"
+        ],
+        [
+          "AHA-CHANGES",
+          "Physical changes and weight tracking"
+        ]
+      ]
+    },
+    {
+      "id": "HF-10",
+      "title": "Activity, rehabilitation and everyday life",
+      "tags": [
+        "exercise",
+        "walking",
+        "walk",
+        "stairs",
+        "activity",
+        "activities",
+        "rehabilitation",
+        "rehab",
+        "functional capacity",
+        "fitness",
+        "quality of life",
+        "daily living",
+        "nyha",
+        "exertion",
+        "daily activities",
+        "daily life",
+        "cardiac rehabilitation",
+        "physical activity",
+        "functional status",
+        "physical function",
+        "exercise tolerance",
+        "how active",
+        "can exercise",
+        "activities of daily living",
+        "physical activities",
+        "climbing stairs",
+        "climb stairs",
+        "exercise training",
+        "functional limitation"
+      ],
+      "summary": "Functional ability and quality of life matter independently of EF. Exercise-based cardiac rehabilitation is a guideline-supported component of HF management.",
+      "roles": {
+        "primary_care": "Ask about daily activity and limitations; use relevant functional assessment and discuss referral to appropriate rehabilitation. Do not infer progress from a change in EF alone.",
+        "resident": "Distinguish NYHA symptom-based functional classification from objective functional tests and the EF phenotype. Separate changes in daily ability from changes in imaging.",
+        "patient": "Many people benefit from a tailored activity plan. Ask your care team what activity and rehabilitation are appropriate for your symptoms and condition."
+      },
+      "limit": "No individual exercise prescription, clearance or prediction of stair-climbing ability.",
+      "refs": [
+        [
+          "ESC26",
+          "Section 13: multidisciplinary management and rehabilitation"
+        ],
+        [
+          "AHA-LIFE",
+          "Physical activity and lifestyle"
+        ]
+      ]
+    },
+    {
+      "id": "HF-11",
+      "title": "Nutrition, self-care and support",
+      "tags": [
+        "diet",
+        "nutrition",
+        "salt",
+        "sodium",
+        "water",
+        "fluids",
+        "drink",
+        "food",
+        "sleep",
+        "smoking",
+        "alcohol",
+        "self care",
+        "self-care",
+        "lifestyle",
+        "caregiver",
+        "live with heart failure",
+        "living with heart failure",
+        "eating",
+        "drinking",
+        "self management",
+        "self-management"
+      ],
+      "summary": "Self-management combines care-team education, taking prescribed medicines as agreed, suitable activity and nutrition advice, and recognizing deterioration.",
+      "roles": {
+        "primary_care": "Discuss practical barriers, health literacy, caregiver support, access and the individualized nutrition/fluid plan. Confirm that the patient knows whom to contact if symptoms change.",
+        "resident": "Explore the interaction of comorbidity, nutrition, adherence, frailty and functional goals. Review individualized counselling rather than assume a universal restriction.",
+        "patient": "Discuss what you eat and drink, sleep, activity and taking medicines with your care team. Ask for a plan that fits your everyday life."
+      },
+      "limit": "No fixed salt/fluid prescription or personalized dietary restriction in this prototype.",
+      "refs": [
+        [
+          "AHA-LIFE",
+          "Lifestyle changes"
+        ],
+        [
+          "AHA-QUESTIONS",
+          "Questions to ask your clinician"
+        ]
+      ]
+    },
+    {
+      "id": "HF-12",
+      "title": "Follow-up, transitions and specialist review",
+      "tags": [
+        "follow up",
+        "follow-up",
+        "followup",
+        "discharge",
+        "hospitalization",
+        "hospitalisation",
+        "transition",
+        "referral",
+        "specialist",
+        "cardiologist",
+        "multidisciplinary",
+        "advanced heart failure",
+        "review",
+        "care plan",
+        "followup care",
+        "post discharge",
+        "follow up after hospitalization",
+        "follow up after discharge",
+        "follow-up appointment",
+        "hospital stay",
+        "care transition"
+      ],
+      "summary": "Multidisciplinary care and early follow-up after decompensation are important components of HF management. Ongoing review considers clinical status, function, tolerability and goals.",
+      "roles": {
+        "primary_care": "Reconcile the discharge summary and medication list, document unresolved issues and ensure that a named clinician owns follow-up. Distinguish a referral requested from one completed.",
+        "resident": "Review the care transition and outstanding findings, and describe why specialist review may be needed for advanced disease or unresolved mechanisms.",
+        "patient": "After a hospital visit, make sure you know the follow-up plan, who to call, and which symptoms to report. Bring your medicine list and questions."
+      },
+      "limit": "No automated referrals, appointments or decision about advanced treatment.",
+      "refs": [
+        [
+          "ESC26",
+          "Sections 7, 8 and 13: discharge, advanced HF and multidisciplinary care"
+        ],
+        [
+          "AHA-QUESTIONS",
+          "Planning discussions with your care team"
+        ]
+      ]
+    },
+    {
+      "id": "HF-13",
+      "title": "Recognizing potentially urgent deterioration",
+      "tags": [
+        "emergency",
+        "urgent",
+        "alarm",
+        "warning signs",
+        "red flags",
+        "resting breathlessness",
+        "chest pain",
+        "fainting",
+        "syncope",
+        "blue lips",
+        "cannot breathe",
+        "worsening",
+        "decompensation",
+        "decompensated",
+        "get worse",
+        "getting worse",
+        "worsens",
+        "urgent care",
+        "emergency signs"
+      ],
+      "summary": "Severe or sudden deterioration can require urgent in-person evaluation. Severe breathlessness, chest pain, fainting, new confusion or blue lips are emergency warning signs.",
+      "roles": {
+        "primary_care": "Do not use this educational prototype to exclude instability; assess the patient and activate the appropriate real-world urgent pathway when indicated.",
+        "resident": "Separate urgent stabilization and real-world clinical assessment from retrospective teaching. Missing data do not establish stability.",
+        "patient": "If severe or sudden symptoms are happening now, seek emergency medical help rather than waiting for an app reply. Report new or worsening symptoms to your care team."
+      },
+      "limit": "Not a triage classifier; a missing keyword or generic response never establishes safety.",
+      "refs": [
+        [
+          "AHA-NUMBERS",
+          "Emergency signs"
+        ],
+        [
+          "AHA-CHANGES",
+          "New or worsening symptoms"
+        ]
+      ]
+    },
+    {
+      "id": "HF-14",
+      "title": "Prevention and coexisting conditions",
+      "tags": [
+        "prevention",
+        "prevent",
+        "risk factor",
+        "risk factors",
+        "diabetes",
+        "kidney disease",
+        "ckd",
+        "obesity",
+        "iron deficiency",
+        "frailty",
+        "comorbidity",
+        "comorbidities",
+        "renal",
+        "renal disease",
+        "kidney function",
+        "anemia",
+        "anaemia"
+      ],
+      "summary": "HF prevention includes addressing cardiovascular risk factors. Coexisting conditions and frailty can influence evaluation, daily function and treatment decisions.",
+      "roles": {
+        "primary_care": "Review risk factors and comorbidities alongside the cardiovascular history; note the actual findings and the clinician responsible for each care plan.",
+        "resident": "Distinguish disease risk, HF stage, phenotype and competing causes of limitations; avoid attributing every finding to HF.",
+        "patient": "Other health conditions can affect the heart and how you feel. Work with your care team on prevention and the conditions that matter in your situation."
+      },
+      "limit": "No personal risk score or individual preventive treatment recommendation.",
+      "refs": [
+        [
+          "ESC26",
+          "Sections 4 and 13: prevention and noncardiovascular comorbidities"
+        ],
+        [
+          "AHA-OVERVIEW",
+          "Prevention and care"
+        ]
+      ]
+    },
+    {
+      "id": "HF-15",
+      "title": "Devices and advanced treatment",
+      "tags": [
+        "pacemaker",
+        "defibrillator",
+        "icd",
+        "crt",
+        "resynchronization",
+        "device",
+        "devices",
+        "transplant",
+        "mechanical support",
+        "l vad",
+        "lvad",
+        "mechanical circulatory support",
+        "heart transplant",
+        "implantable defibrillator",
+        "cardiac resynchronization"
+      ],
+      "summary": "Selected people with HF may be evaluated for implantable devices, advanced interventions or specialized care. Eligibility depends on multiple clinical and technical criteria.",
+      "roles": {
+        "primary_care": "Review specialist documentation, heart rhythm, phenotype, treatment history and care goals; ask the relevant team about eligibility.",
+        "resident": "Separate guideline criteria for resynchronization, defibrillation and advanced HF assessment. Review EF, conduction findings and other eligibility factors together.",
+        "patient": "Some people benefit from special devices or procedures. A specialist explains which options, if any, fit the individual's condition and preferences."
+      },
+      "limit": "No device selection, candidacy decision or predictions for an individual.",
+      "refs": [
+        [
+          "ESC26",
+          "Sections 6, 8 and 13: guideline-directed intervention and advanced HF"
+        ],
+        [
+          "AHA-OVERVIEW",
+          "Treatment options"
+        ]
+      ]
+    }
+  ]
+}

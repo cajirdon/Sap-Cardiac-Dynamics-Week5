@@ -13,8 +13,10 @@ from fastapi.responses import HTMLResponse, RedirectResponse, Response
 from conversation import Conversations
 from evidence_flow import run_evidence
 from sap_cardiaca import card, read_data
+from hf_companion import router as companion_router
 
-app = FastAPI(title="Sap | Cardiac Dynamics", docs_url=None, redoc_url=None, openapi_url=None)
+app = FastAPI(title="Sap | Heart Failure Companion", docs_url=None, redoc_url=None, openapi_url=None)
+app.include_router(companion_router)
 ROLES = {"primary_care": "Primary Care", "resident": "Resident", "patient": "Patient"}
 QUESTIONS = {
     "ef": ("How was 45.8% calculated?", ("EF-ASE-2015",)),
@@ -91,11 +93,12 @@ def home(request: Request, role: str = "", case_id: str = "", question: str = ""
                      f'<dt>Simulated end-systolic pressure</dt><dd>{sim["end_systolic_pressure_mmhg"]:g} mmHg</dd></dl></article>')
     label, ids = QUESTIONS[question]
     page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sap | Cardiac Dynamics</title><link rel="stylesheet" href="/styles.css"></head><body><main>
-<header><p class="eyebrow">AIE11 · EDUCATIONAL PROTOTYPE</p><h1>Sap | Cardiac Dynamics</h1>
-<p>Same ejection fraction. Different simulated pressures. See what the report does and does not establish.</p></header>
+<title>Sap | Heart Failure Companion</title><link rel="stylesheet" href="/styles.css"></head><body><main>
+<header><p class="eyebrow">SAP · AIE11 EDUCATIONAL PROTOTYPE</p><h1>Sap | Heart Failure Companion</h1>
+<p>Evidence-based education for primary care, residents and patients. Explore heart failure and understand the limits of each finding.</p></header>
 <section aria-labelledby="roles"><h2 id="roles">Choose a role</h2><nav aria-label="Role">{role_links}</nav></section>
-<section aria-labelledby="compare"><h2 id="compare">Compare the fictional cases</h2><div class="tiles">{''.join(tiles)}</div>
+<section class="panel companion-entry"><p class="eyebrow-dark">ASK · LEARN · EXPLORE</p><h2>Heart Failure Companion</h2><p>Explore fifteen curated areas of heart failure, with explanations adapted to your selected role.</p><form method="post" action="/companion"><input type="hidden" name="role" value="{role}"><label for="hf-question">Ask a general heart-failure question</label><input id="hf-question" name="question" maxlength="320" autocomplete="off" required placeholder="E.g. Why is BNP measured?"><button type="submit">Find evidence</button></form><p class="fine">Educational only: no patient records, personal test values, prescribing or diagnosis. Seek urgent care for severe or sudden symptoms.</p><nav><a class="action" href="/companion?role={role}">Ask about heart failure</a><a href="/lab?role={role}">Open interactive lab</a><a href="/scenario?role={role}">Work through a fictional case</a></nav></section>
+<section aria-labelledby="compare"><h2 id="compare">Cardiac Dynamics · Compare the fictional cases</h2><p>Same ejection fraction, different simulated pressures. These are simplified hypothetical examples.</p><div class="tiles">{''.join(tiles)}</div>
 <p class="notice"><strong>Not measured:</strong> mechanical timing, ventricular end-systolic pressure, and stair-climbing ability. Simulated ventricular pressure is not an arm-cuff reading.</p></section>
 <section class="panel" aria-labelledby="explore"><h2 id="explore">Explore an explanation</h2><p>{escape(selected['explanation'])}</p>
 <nav aria-label="Selected case">{case_links}</nav><nav class="questions" aria-label="Example questions">{question_links}</nav>
