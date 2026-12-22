@@ -29,3 +29,7 @@ December 21 local HTTP smoke: the resident view label, the two simulated pressur
 1. Keep deterministic simulation, versioned evidence links, and the hard boundary between simulated, recorded and unavailable. The baseline's live article failure supports retaining explicit abstention.
 2. Keep the simpler default retriever until a larger independently authored test shows added supported answers. Neither BM25 nor phrase reranking justified a switch in the current replay.
 3. Record live latency, verified citations and declared partial coverage over multiple runs. Validate mobile and desktop access from a non-owner session, then record the actual app. Do not imply the demo is publicly verified until these checks pass.
+
+## December 22 hosted verification update
+
+The NVIDIA free endpoint passed three public role checks with exact evidence, same simulated values, correct two-turn context and reset; total reported provider cost $0.00. See [the dated receipt](nvidia-live-receipt.md). The current regression suite passed 43/43, and the frozen bank 30/30; these are distinct from the small live sample. Physical iPhone, evaluator access and final demo/submission remain separate gates. Prior local results above are historical, not overwritten.

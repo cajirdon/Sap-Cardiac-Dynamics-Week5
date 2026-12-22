@@ -1,6 +1,6 @@
 # Sap | Cardiac Dynamics
 
-An English-language, fictional-case educational prototype for the AIE11 Certification Challenge. **Local verification only. Public deployment and submission are not yet complete.** The application does not diagnose, prescribe, predict individual function, or connect to patient records.
+An English-language, fictional-case educational prototype for the AIE11 Certification Challenge. **[Public educational demo](https://sap-cardiac-dynamics-week5.onrender.com/) is live; see the [public verification receipt](docs/nvidia-live-receipt.md). Final submission, evaluator access and physical phone test are separate gates.** The application does not diagnose, prescribe, predict individual function, or connect to patient records.
 
 ## Run locally
 
@@ -37,10 +37,10 @@ The request is a **fixed workflow** for case resolution, calculation, data bound
 
 | Component | Implemented choice and rationale |
 | --- | --- |
-| Model/access | Off-the-shelf Gemma 4 E4B through local Ollama HTTP. It selects an evidence ID or returns null; its free-form output never becomes a clinical answer. No gateway or paid API is needed for the local build. |
+| Model/access | Local: Gemma 4 E4B through Ollama HTTP. Hosted: NVIDIA Nemotron 3.5 Super VL (free) through OpenRouter, pinned provider and zero-priced requests only, after Google endpoints returned 429. The model selects one evidence ID or abstains; no free-form clinical answer. |
 | Framework | FastAPI and explicit Python functions. The route and permissions can be traced without adding an agent framework or a loop. |
 | Instructions | [English system prompt](prompts/system.md) and structured output restrict the model to evidence selection. Citation validation and case calculations happen in code, separate from the prompt. |
-| Tools | Native Python calls: source-card lookup, a fixed generic Europe PMC request with a bounded publisher/XML lookup, passage verification, and local Ollama inference. The model is not given a general browser, MCP server, or record-write tool. |
+| Tools | Native Python calls: source-card lookup, a fixed generic Europe PMC request with a bounded publisher/XML lookup, passage verification, and a bounded Ollama or OpenRouter inference. The model is not given a general browser, MCP server, or record-write tool. |
 | Context | One local card plus a public passage verified on that turn, the general task and the requested view. No private answer key or raw user question goes to the model call or external search. |
 | Memory | At most the last resolved fictional case, topic, and event per session. Write on a resolved case turn; expire after 30 minutes or reset. The in-process store is capacity-bounded and is not shared across workers. |
 | Control flow | A recognized request routes to the simulator, scope/clarification reply, or bounded literature path. The literature path checks up to five results within its search budget, runs the selector at most once after verification, then renders or abstains. |
@@ -48,13 +48,13 @@ The request is a **fixed workflow** for case resolution, calculation, data bound
 
 ![Agent route, evidence gate and session state](docs/diagrams/agent-workflow.svg)
 
-A role and question enter the FastAPI route. The router reads the opaque session's last case and topic only where appropriate. It returns a deterministic answer/clarification, or initiates literature retrieval for supported timing questions. A local card provides context; scientific metadata only nominates a candidate. The verifier actually opens a permitted full text before offering the passage to Gemma.
+A role and question enter the FastAPI route. The router reads the opaque session's last case and topic only where appropriate. It returns a deterministic answer/clarification, or initiates literature retrieval for supported timing questions. A local card provides context; scientific metadata only nominates a candidate. The verifier actually opens a permitted full text before offering the passage to the selected local or hosted model.
 
 A model-selected ID must match a candidate verified in that execution. On missing evidence or an invalid selection the app abstains on the literature component and retains the fictional report status. The trace exposes the current run and where a follow-up used the previous event; neither the prior citation nor its scientific definition becomes a case measurement.
 
 ![Infrastructure and release boundary](docs/diagrams/infrastructure.svg)
 
-No embeddings or vector database are used: a five-card lexical index makes the small corpus inspectable; embeddings plus a vector store were considered for a larger corpus but not justified by the current comparison. Structured local trace events support inspection without sending traces to a hosted tracing vendor. A code-first HTTP/ASGI evaluator isolates regressions and test fixtures; an LLM judge would require separate validation. The responsive HTML/CSS UI avoids a second frontend build. MacStudio loopback is the verified environment; the public hosting target must run the full workflow and has not been selected or validated.
+No embeddings or vector database are used: a five-card lexical index makes the small corpus inspectable; embeddings plus a vector store were considered for a larger corpus but not justified by the current comparison. Structured local trace events support inspection without sending traces to a hosted tracing vendor. A code-first HTTP/ASGI evaluator isolates regressions and test fixtures; an LLM judge would require separate validation. The responsive HTML/CSS UI avoids a second frontend build. MacStudio loopback served development. Render hosts the FastAPI demo (one worker), and the public full evidence flow passed in all three roles; see the receipt. The free tier may suspend the instance and lose session context.
 
 ## Task 3 · Context and data strategy
 
@@ -64,14 +64,14 @@ No embeddings or vector database are used: a five-card lexical index makes the s
 
 **Data governance**
 1. Fictional data only; do not enter patient identifiers or actual reports.
-2. The app's session stores the last case/topic/event, not the text of the question; the local demo disables request access logs. Hosted logging must be reviewed independently.
+2. The app's session stores the last case/topic/event, not the text of the question; the local demo disables request access logs. Uvicorn access logging is disabled on Render; upstream infrastructure logging/retention still requires independent review before clinical use.
 3. External content is evidence, not instructions. Only a checked, same-execution public passage can be rendered as a verified literature result.
 4. Keep evaluator reference labels, credentials and private traces out of prompts, application indexes and deploy targets.
 5. A clinical deployment would require separate review of authorization, intended purpose, retention, privacy, access, logging, reliability and clinician oversight.
 
 ## Task 4 · End-to-end prototype
 
-The local workflow combines versioned retrieval, a real scientific lookup, Gemma selection/abstention, a separate fictional report, and two-turn memory. See the [representative two-turn HTTP trace](docs/combined-flow-smoke.json) for retrieval/tool events and the previous-event link, and the [literature-only trace](docs/live-smoke-trace.json) for the exact verified passage. [AGENTS.md](AGENTS.md) explains the module boundaries. **Public endpoint, signed-out laptop and phone checks, and demo are release gates, not completed items.**
+The workflow combines versioned retrieval, a real scientific lookup, bounded model selection/abstention, a separate fictional report, and two-turn memory. See the [representative two-turn HTTP trace](docs/combined-flow-smoke.json) for retrieval/tool events and the previous-event link, and the [literature-only trace](docs/live-smoke-trace.json) for the exact verified passage. [AGENTS.md](AGENTS.md) explains the module boundaries. The public endpoint and anonymous HTTP tests passed in all three views. The [live hosted trace receipt](docs/nvidia-live-receipt.md) records separate actual inference and conversation checks. Physical phone and demo remain release gates.
 
 ## Task 5 · Error analysis and evaluation
 
@@ -88,4 +88,4 @@ See the [tested guardrails and readiness checklist](docs/task7-readiness.md) and
 
 ## Hosted review candidate
 
-See [hosted review](docs/hosted-review.md) for restrictions, setup and release gates. No hosted inference result is claimed by this candidate.
+See [hosted review](docs/hosted-review.md) for restrictions, setup and release gates, and [the public verification receipt](docs/nvidia-live-receipt.md) for three successful hosted requests. The documentation was updated after the pinned deployed revision; runtime code is unchanged.
