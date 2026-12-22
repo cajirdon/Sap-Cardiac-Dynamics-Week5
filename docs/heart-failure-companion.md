@@ -27,4 +27,4 @@ Current local result: original private replay 30/30 on same frozen fixture bank;
 
 ## Go/no-go
 
-Proceed to public verification only from the independent candidate branch; the previously verified hosted-review branch remains the rollback baseline. Recheck public desktop/mobile access, all three workspaces, role switch and local lookup; run one existing live evidence request as a regression. The actual deployed commit and outcome must be recorded separately. Independent human and clinician evaluation, broader terminology, evidence currency, local jurisdictional adaptation and formal safety review are required before any clinical-use scope.
+The owner authorized deployment of the independent candidate revision. [Public extension receipt](extension-public-receipt.md) records the exact deployed commit, 11 public checks and one successful live evidence regression; hosted-review remains the rollback baseline. Real iPhone recheck and recorded submission remain separate gates. Independent human and clinician evaluation, broader terminology, evidence currency, local jurisdictional adaptation and formal safety review are required before any clinical-use scope.

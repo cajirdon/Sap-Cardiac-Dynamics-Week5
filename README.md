@@ -1,6 +1,6 @@
 # Sap | Heart Failure Companion
 
-**Extension candidate:** broadened the original Cardiac Dynamics educational prototype with a 15-topic evidence library, role-specific free-text educational queries, a progressive fictional vignette, and an interactive one-factor sensitivity lab. See [extension report and verification](docs/heart-failure-companion.md). The prior public release receipt below refers to the original candidate, not this extension until independently deployed and checked.
+**Public extension:** broadened the original Cardiac Dynamics educational prototype with a 15-topic evidence library, role-specific free-text educational queries, a progressive fictional vignette, and an interactive one-factor sensitivity lab. See [extension report and verification](docs/heart-failure-companion.md). See the [public extension receipt](docs/extension-public-receipt.md) for the exact successful deployment and public checks. The prior public release receipt below is retained as historical evidence.
 
 The prior release, Sap | Cardiac Dynamics, is an English-language fictional-case educational prototype for the AIE11 Certification Challenge. **[Public educational demo](https://sap-cardiac-dynamics-week5.onrender.com/) is live; see the [public verification receipt](docs/nvidia-live-receipt.md). Anonymous repository access and user-reported iPhone Safari access are confirmed; recorded demo and formal submission remain separate gates.** The application does not diagnose, prescribe, predict individual function, or connect to patient records.
 
