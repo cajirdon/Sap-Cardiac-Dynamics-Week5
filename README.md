@@ -88,6 +88,19 @@ See the [iteration history](docs/task6-iteration.md) for the router and safety c
 See the [tested guardrails and readiness checklist](docs/task7-readiness.md) and [stakeholder readout](docs/stakeholder-readout.md). The [December 21 local release preflight](docs/local-preflight.md) records fresh setup, actual HTTP and live tool checks. The application can demonstrate its safety boundaries with fictional inputs; it is not intended for clinical use. Retain verified sources and deterministic facts; expand independently authored evaluation families before considering broader deployment.
 
 
+## Optional deliverables · explicit evidence
+
+| Official optional item | Status and evidence |
+| --- | --- |
+| T1 — real-world validation | Formative clinician co-design and feedback, not an independent clinical study: [walkthrough](docs/task1-clinician-walkthrough.md), [Companion scope correction](docs/heart-failure-companion.md), [owner feedback](docs/stakeholder-readout.md). |
+| T1 — business metric | Not completed: time to a verifiable explanation is a proposed metric; no measured operational time savings or financial impact. |
+| T2 — LLM gateway | Completed: pinned, zero-priced OpenRouter NVIDIA selector; [public receipt](docs/extension-public-receipt.md). |
+| T2 — MCP server | Not implemented; native tools and explicit policy checks were sufficient for this prototype. |
+| T5 — latency breakdown | Partial: trace events record local retrieval, external search/verification and model selection durations separately; no isolated full per-request guardrail-overhead study. [Live receipt](docs/extension-public-receipt.md). |
+| T5 — core metrics scorecard | Completed: same 30-scenario, 35-request controlled bank per arm; request P95, metered API cost per 1,000 (zero in fixture mode), intended/unintended abstention rates and joint evaluation score. [Evidence scorecard](docs/evaluation-replay.md). |
+| T6 — automated evals | Completed: `make eval` runs 52 test methods and public smoke fixtures; the separate reviewer archive can reproduce the original frozen baseline and all three current arms using one command. |
+| T7 — stakeholder readout | Completed: [one-page stakeholder readout](docs/stakeholder-readout.md) includes the expanded scope, actual engineering outcomes, boundaries, owner feedback and next steps. |
+
 ## Hosted review candidate
 
 See [hosted review](docs/hosted-review.md) for restrictions, setup and release gates, and [the public verification receipt](docs/nvidia-live-receipt.md) for three successful hosted requests. The documentation was updated after the pinned deployed revision; runtime code is unchanged.
