@@ -9,7 +9,7 @@ Sap | Heart Failure Companion is an English-language fictional-case educational 
 **Submission status (23 December 2026, 12:11 America/Bogota):** certification project submitted on Maven and visible in the cohort's Certification Challenge project channel. The three links were checked: app HTTP 200, anonymous video download matched the approved MP4 SHA-256, and this public branch contains the final source and evidence. The running application was not redeployed. Certification outcome is pending the instructors' evaluation.
 
 - [Live application](https://sap-cardiac-dynamics-week5.onrender.com/) — free Render instance; the first request after inactivity may be delayed.
-- [Final English video walkthrough (5:13)](https://drive.google.com/file/d/1MwbwvoWUjbq68J_lcrYIgxduNP-3il29/view?usp=drivesdk) — approved by the presenter, with AI-assisted English dubbing; Google Drive link access is Viewer.
+- [Final English video walkthrough (5:13)](https://drive.google.com/file/d/1MwbwvoWUjbq68J_lcrYIgxduNP-3il29/view?usp=drivesdk) — approved final recording; Google Drive link access is Viewer.
 - [Evaluation replay and instructions](docs/evaluation-replay.md): 15 original scenarios plus 15 manually authored synthetic variants; frozen control 17/30 → 30/30 on the same development bank (not independent clinical validation). The public `make eval` runs regression tests and three smoke fixtures; the full frozen replay requires the separate evaluator archive, never loaded by the app.
 - 52 regression test methods, 18/18 role questions, 12/12 boundary requests; after the owner’s physical iPhone test, December 23 closure checks returned 13/13 HTTPS successes using desktop and mobile user agents. Runtime remains pinned to `8920a0d0cc11225f6f493686847454cde11dd65d`.
 
