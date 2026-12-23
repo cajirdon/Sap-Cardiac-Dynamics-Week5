@@ -1,8 +1,15 @@
 # Sap | Heart Failure Companion
 
-**Public extension:** broadened the original Cardiac Dynamics educational prototype with a 15-topic evidence library, role-specific free-text educational queries, a progressive fictional vignette, and an interactive one-factor sensitivity lab. See [extension report and verification](docs/heart-failure-companion.md). See the [public extension receipt](docs/extension-public-receipt.md) for the exact successful deployment and public checks. The prior public release receipt below is retained as historical evidence.
+**Final AIE11 Certification Challenge release:** broadened the original Cardiac Dynamics educational prototype with a 15-topic evidence library, role-specific free-text educational queries, a progressive fictional vignette, and an interactive one-factor sensitivity lab. See [extension report and verification](docs/heart-failure-companion.md). See the [public extension receipt](docs/extension-public-receipt.md) for the exact successful deployment and public checks. The prior public release receipt below is retained as historical evidence.
 
-The prior release, Sap | Cardiac Dynamics, is an English-language fictional-case educational prototype for the AIE11 Certification Challenge. **[Public educational demo](https://sap-cardiac-dynamics-week5.onrender.com/) is live; see the [public verification receipt](docs/nvidia-live-receipt.md). Anonymous repository access and user-reported iPhone Safari access are confirmed; recorded demo and formal submission remain separate gates.** The application does not diagnose, prescribe, predict individual function, or connect to patient records.
+Sap | Heart Failure Companion is an English-language fictional-case educational prototype. **[Public educational demo](https://sap-cardiac-dynamics-week5.onrender.com/) is live; see the [public verification receipt](docs/extension-public-receipt.md). Anonymous repository access and user-reported iPhone Safari access are confirmed.** The application does not diagnose, prescribe, predict individual function, or connect to patient records.
+
+## Final demonstration and evaluation
+
+- [Live application](https://sap-cardiac-dynamics-week5.onrender.com/) — free Render instance; the first request after inactivity may be delayed.
+- [Final English video walkthrough (5:13)](https://drive.google.com/file/d/1MwbwvoWUjbq68J_lcrYIgxduNP-3il29/view?usp=drivesdk) — approved by the presenter, with AI-assisted English dubbing; Google Drive link access is Viewer.
+- [Evaluation replay and instructions](docs/evaluation-replay.md): 15 original scenarios plus 15 manually authored synthetic variants; frozen control 17/30 → 30/30 on the same development bank (not independent clinical validation). The public `make eval` runs regression tests and three smoke fixtures; the full frozen replay requires the separate evaluator archive, never loaded by the app.
+- 52 regression test methods, 18/18 role questions, 12/12 boundary requests; after the owner’s physical iPhone test, December 23 closure checks returned 13/13 HTTPS successes using desktop and mobile user agents. Runtime remains pinned to `8920a0d0cc11225f6f493686847454cde11dd65d`.
 
 ## Run locally
 
@@ -73,7 +80,7 @@ No embeddings or vector database are used: a five-card lexical index makes the s
 
 ## Task 4 · End-to-end prototype
 
-The workflow combines versioned retrieval, a real scientific lookup, bounded model selection/abstention, a separate fictional report, and two-turn memory. See the [representative two-turn HTTP trace](docs/combined-flow-smoke.json) for retrieval/tool events and the previous-event link, and the [literature-only trace](docs/live-smoke-trace.json) for the exact verified passage. [AGENTS.md](AGENTS.md) explains the module boundaries. The public endpoint and anonymous HTTP tests passed in all three views. The [live hosted trace receipt](docs/nvidia-live-receipt.md) records separate actual inference and conversation checks. The owner reported a successful physical iPhone Safari check; anonymous GitHub access was verified. The recorded demo remains a release gate.
+The workflow combines versioned retrieval, a real scientific lookup, bounded model selection/abstention, a separate fictional report, and two-turn memory. See the [representative two-turn HTTP trace](docs/combined-flow-smoke.json) for retrieval/tool events and the previous-event link, and the [literature-only trace](docs/live-smoke-trace.json) for the exact verified passage. [AGENTS.md](AGENTS.md) explains the module boundaries. The public endpoint and anonymous HTTP tests passed in all three views. The [live hosted trace receipt](docs/nvidia-live-receipt.md) records separate actual inference and conversation checks. The owner reported a successful physical iPhone Safari check; anonymous GitHub access was verified. The final 5:13 recorded demonstration is linked above.
 
 ## Task 5 · Error analysis and evaluation
 
@@ -103,4 +110,4 @@ See the [tested guardrails and readiness checklist](docs/task7-readiness.md) and
 
 ## Hosted review candidate
 
-See [hosted review](docs/hosted-review.md) for restrictions, setup and release gates, and [the public verification receipt](docs/nvidia-live-receipt.md) for three successful hosted requests. The documentation was updated after the pinned deployed revision; runtime code is unchanged.
+See [hosted review](docs/hosted-review.md) for restrictions, setup and release gates, and [the public verification receipt](docs/nvidia-live-receipt.md) for three successful hosted requests. The documentation was updated after the pinned deployed revision; runtime code is unchanged. The dated receipts preserve their historical release-gate status; the December 23 final demonstration and verification are summarized above.
