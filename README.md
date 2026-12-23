@@ -1,6 +1,12 @@
-# Sap | Cardiac Dynamics
+# Sap | Heart Failure Companion
 
-An English-language, fictional-case educational prototype for the AIE11 Certification Challenge. **Local verification only. Public deployment and submission are not yet complete.** The application does not diagnose, prescribe, predict individual function, or connect to patient records.
+**Final AIE11 Certification Challenge version:** [Heart Failure Companion branch](https://github.com/cajirdon/Sap-Cardiac-Dynamics-Week5/tree/heart-failure-companion) · [Public educational app](https://sap-cardiac-dynamics-week5.onrender.com/). Open the final branch for Tasks 1–7, the expanded three-role application, evaluation and deployment receipts.
+
+The code and documentation below preserve the original local Cardiac Dynamics baseline for comparison. They are not the final deployed version.
+
+## Historical baseline · Sap | Cardiac Dynamics
+
+An English-language, fictional-case educational prototype for the AIE11 Certification Challenge. The application does not diagnose, prescribe, predict individual function, or connect to patient records.
 
 ## Run locally
 
